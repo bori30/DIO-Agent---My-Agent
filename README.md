@@ -79,19 +79,31 @@ Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada p
 ### Configure
 
 _Cole o print do DIO Agent se apresentando._
+<img width="1366" height="768" alt="Captura de tela 2026-12-28 184616 - Configure o DIO Agent" src="https://github.com/user-attachments/assets/fd101030-6421-45d9-b8eb-db41e25261dd" />
+
 
 ### Estudar
 
 _Cole o print da explicação._
+<img width="1366" height="768" alt="Captura de tela 2026-12-28 184708 - Estudar" src="https://github.com/user-attachments/assets/ead8877e-385e-4ad9-94c6-6f2ec3be26c5" />
+
 
 ### Praticar
 
 _Cole o print da dica que destravou você._
+<img width="1366" height="2304" alt="capturas_unidas - PRATICAR" src="https://github.com/user-attachments/assets/2c97c529-af09-41b3-96dd-96d3f6e0ccfc" />
+
 
 ### Planejar
 
 _Cole o print do seu plano de estudos._
+<img width="1366" height="3840" alt="capturas_5_recentes - PLANEJAR" src="https://github.com/user-attachments/assets/dcbde823-7b21-4e6a-8670-03f52f441404" />
+
 
 ### Como foi para você
 
 _Conte em poucas linhas como foi usar o DIO Agent pela primeira vez._
+POXA !!!  Muito bacana !  Bastante interativo, tranquilo... SUCESSO !!
+E colou legal com o Harness (no caso, a parceria sugerida, o Google Antigravity).
+Uma colaboração proficiente entre a ciência e o usuário... quem dera toda parceria "artificial" fosse assim... ("the war is over")
+
